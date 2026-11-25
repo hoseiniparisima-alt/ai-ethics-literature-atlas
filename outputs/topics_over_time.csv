@@ -1,0 +1,241 @@
+Topic,Words,Frequency,Timestamp
+2,"spectrum, throughput, algorithm, fairness, assignment",2,2010
+3,"encoding, sequences, algorithms, general, data",2,2010
+17,"african, societies, review, governance, considerations governance",1,2010
+17,"african, societies, governance, data governance, ai applications",4,2011
+3,"clustering, fuzzy, means, clustering algorithms, means clustering",1,2012
+17,"african, governance, societies, ethics, ethics governance",2,2012
+2,"algorithm, traffic, channel, proportional, flow",2,2013
+17,"african, governance, societies, uganda, ethics",4,2013
+2,"flows, core, active, privileged, allocation",1,2014
+17,"african, public, ethics governance, governance, independent oversight",1,2014
+1,"ais, debate, machines, remain, questions",1,2015
+1,"16, workshop, intelligence, artificial, artificial intelligence",2,2016
+2,"scheduling, algorithm, fairness, allocation, load",2,2016
+-1,"recruitment, talent, digital platforms, innovation digital, digital",1,2017
+0,"moral ethical, ethical philosophical, courses, course, philosophical",1,2017
+1,"movie, impact use, human values, human, use data",2,2017
+2,"algorithmic fairness, beliefs, fairness, algorithmic, correlate",1,2017
+12,"legal, ll, law, currently used, topics include",1,2017
+18,"fair, copyright, use, doctrine, works",2,2017
+-1,"ethical, systems, fact, paper, society",3,2018
+1,"conference, engineers, ethics, tool, presence",3,2018
+2,"fairness, algorithmic, fair, algorithms, algorithmic fairness",10,2018
+5,"reciprocal, symmetry, crm, customer, customer centric",1,2018
+14,"cybersecurity, ml, threat, threats, detection",1,2018
+18,"art, visual, digital, artistic, creativity",1,2018
+23,"mental, health, mental health, surveillance, environmental",1,2018
+27,"federated, privacy, federated learning, aggregation, preserving",1,2018
+34,"knowledge, knowledge work, knowledge workers, knowledge based, work",1,2018
+35,"reciprocal, symmetry, leadership, organizational, digital economy",1,2018
+-1,"damage, autonomous, teams, data, ai",10,2019
+1,"ethics, ethical, ai, human, ai ethics",12,2019
+2,"fairness, algorithmic, offloading, algorithmic fairness, algorithm",10,2019
+3,"health, 2019, healthcare, radiology, health information",4,2019
+4,"cost, accounting, cost efficiency, financial, efficiency",1,2019
+5,"marketing, digital marketing, advertising, targeting, content creation",2,2019
+7,"recognition systems, emotional, recognition, learning, systems",2,2019
+8,"continuous, lifecycle, llm, lifecycle management, checks",1,2019
+9,"vehicles, autonomous vehicles, international, countries, legal",2,2019
+10,"reciprocal, symmetry, bi, business, integrated approach",1,2019
+12,"law enforcement, enforcement, police, law, netherlands",2,2019
+15,"hr, analytics, employee, analytical, data",1,2019
+30,"screening, hiring, bert, recruitment, models",1,2019
+33,"auto, transport, logistics, platform, vehicle",1,2019
+37,"decision making, decision, making, policy, driven policy",1,2019
+-1,"ai, ethics, artificial, artificial intelligence, intelligence",44,2020
+0,"education, 2018, 2019, industrial revolution, industrial",4,2020
+1,"ethics, ai ethics, ai, ethical, artificial",28,2020
+2,"fairness, algorithmic, algorithmic fairness, discrimination, algorithms",23,2020
+3,"healthcare, health, imaging, data, cancer",10,2020
+4,"financial, error, banking, explainable, calibration",6,2020
+5,"marketing, advertising, customer, consumer, recommendation systems",4,2020
+7,"deep neural, deep, neural, interpretability, neural networks",1,2020
+9,"human rights, applicable, rights, generally, laws",2,2020
+12,"ai law, law, intelligence law, ai good, good",1,2020
+13,"media, news, public, negative, journalism",2,2020
+14,"threat, cybersecurity, cyber, security, xai",1,2020
+17,"african, africa, rights, community, human rights",1,2020
+19,"india, south asian, countries, asian, south",1,2020
+23,"ethical analysis, practice, mental, mental health, frameworks",1,2020
+27,"private, tokens, local, credibility, deep learning",1,2020
+30,"hiring, screening, 12, male, female",1,2020
+36,"civil, christian, rome, ai ethical, ethics artificial",1,2020
+37,"humanities, contents, ai ethics, studies ai, ethics",4,2020
+-1,"ai, data, ethics, ethical, governance",55,2021
+0,"education, ai, ethics, learning, educational",11,2021
+1,"ethics, ai ethics, ai, ethical, principles",43,2021
+2,"fairness, algorithmic, algorithmic fairness, bias, algorithms",36,2021
+3,"diagnosis, voice, data, health, remote",13,2021
+4,"financial, fraud, auditing, fraud detection, detection",8,2021
+5,"marketing, customer, crm, customer engagement, tourism",4,2021
+6,"impacts, sdgs, sustainable, sustainable development, sustainability",3,2021
+7,"reason, explainability, argument, ai explainability, try",1,2021
+8,"data science, responsible data, science, data, mlops",2,2021
+9,"artificial intelligence, artificial, intelligence, rights, human rights",5,2021
+11,"schemes, argument, llms, argumentation, ai frameworks",3,2021
+12,"legal, making processes, ai integration, transformative, biases",1,2021
+14,"threats, cybersecurity, ai cybersecurity, threat, incident",1,2021
+15,"hrm, hr, employee, adoption, human resource",1,2021
+21,"procurement, contract, governance, designing ethical, international",1,2021
+22,"dt, ai led, corporate, led, ethical",2,2021
+23,"mental, mental health, health, disorders, personality",3,2021
+24,"military, defense, autonomous, application, ai",2,2021
+25,"bibliometric, business, approach different, ai accelerate, data insights",1,2021
+27,"federated, federated learning, privacy, privacy preserving, preserving",1,2021
+30,"selection, personnel, ml, candidate, ml based",1,2021
+37,"ai ethics, ai, explicability, ethics, paradox",5,2021
+38,"workers, feminist, women, facial recognition, gender",3,2021
+-1,"ai, data, ethics, ethical, privacy",68,2022
+0,"education, ai, learning, ethics education, students",19,2022
+1,"ethics, ai, ai ethics, ethical, artificial",57,2022
+2,"fairness, algorithmic, algorithmic fairness, algorithms, fair",53,2022
+3,"healthcare, medical, patient, ai, ai healthcare",13,2022
+4,"financial, banking, services, risk, fraud",11,2022
+5,"customer, crm, marketing, intelligent, personalization",5,2022
+6,"environmental, earth, iot, sustainability, ethics",6,2022
+7,"explainable, xai, learning, models, explanations",7,2022
+8,"governance, data, lineage, metadata, compliance",5,2022
+9,"china, chinese, rights, international, human rights",8,2022
+10,"business models, business, models, revolution, businesses",1,2022
+12,"justice, dialogue, law, application, multi disciplinary",2,2022
+13,"journalism, media, editorial, news, content",1,2022
+14,"threat, cybersecurity, security, detection, cyber",3,2022
+15,"hr, recruitment, digital transformation, transformation, ai powered",1,2022
+16,"islamic, virtue, ethical, current, ethics",1,2022
+17,"african, africa, ethics, narratives, ai",4,2022
+18,"art, media, content, artistic, music",3,2022
+19,"india, ethics design, algorithmic, predictive policing, indian",1,2022
+20,"authors, team, review, author, comments",1,2022
+22,"eco, ethics, business ethics, corporate, business",2,2022
+23,"mental, mental health, behaviours, users, health",2,2022
+24,"military, arms, control, proliferation, international",3,2022
+25,"research, analysis, extracted, ethical dimensions, ethics",3,2022
+27,"federated, federated learning, learning, graph, privacy",3,2022
+28,"governance, enforcement, governance implementation, enforcement mechanisms, r2",1,2022
+30,"recruitment, talent acquisition, acquisition, talent, candidate",1,2022
+33,"supply, inventory, demand, supply chain, chain",1,2022
+36,"rome, common, human flourishing, flourishing, health care",2,2022
+37,"ai, ai ethics, ethics education, education, ethics",4,2022
+38,"gender, feminist, women, recognition, gender bias",3,2022
+-1,"data, ai, ethical, information, code",146,2023
+0,"education, ai, students, learning, educational",42,2023
+1,"ethics, ai, ai ethics, ethical, artificial",74,2023
+2,"fairness, algorithmic, bias, algorithmic fairness, models",64,2023
+3,"healthcare, clinical, patient, data, health",43,2023
+4,"financial, credit, banking, data, risk",30,2023
+5,"marketing, customer, consumer, ai, driven",15,2023
+6,"energy, sustainability, environmental, sustainable, water",11,2023
+7,"xai, dl, learning, deep, ml",6,2023
+8,"data, governance, enterprise, compliance, privacy",5,2023
+9,"international, rights, human rights, eu, regulation",4,2023
+10,"business, startups, generative ai, generative, ai",8,2023
+11,"chatgpt, language, gpt, chat, conversational",14,2023
+12,"legal, law, criminal, justice, ai",7,2023
+13,"media, news, journalism, narratives, ai shaping",2,2023
+14,"cybersecurity, threats, threat, detection, response",2,2023
+15,"hr, hrm, employee, recruitment, talent",8,2023
+16,"islamic, al, ethical, moral, contemporary challenges",3,2023
+17,"african, relational, africa, ethics, western",6,2023
+18,"works, authorship, music, architecture, creative",3,2023
+19,"india, rural, indian, governance, service delivery",5,2023
+20,"research, medicine, ai research, medical ai, ai",2,2023
+21,"risk, organizational, organizational factors, deployment, ai risk",3,2023
+22,"digital ethics, introduction, implementation processes, business, intelligence application",1,2023
+23,"stress, mental, mental health, health, level",2,2023
+24,"military, conflict, der, armed, ukraine",9,2023
+25,"humanities, analysis, keyword, research, artificial intelligence",2,2023
+26,"medical education, medical, education, health care, worlds",1,2023
+27,"federated, federated learning, learning, blockchain, privacy",4,2023
+28,"public, projects, public administration, administration, government",2,2023
+29,"libraries, library, user, information, information science",2,2023
+30,"recruitment, perceived effectiveness, algorithms, perceived, hr",2,2023
+31,"islamic, academic, students, utilization, education",1,2023
+32,"deepfake, law, according, indonesia, accountability",1,2023
+34,"job, jobs, productivity, workforce, ai",3,2023
+36,"event, rome, signed, reliability security, world largest",1,2023
+37,"using text, privacy policies, household, text mining, ethics standards",2,2023
+38,"gebru, women, gender, diversity, feminist",2,2023
+39,"deepfakes, facebook, news, media, social media",2,2023
+-1,"ai, ethical, data, systems, intelligence",367,2024
+0,"education, students, ai, learning, educational",216,2024
+1,"ethics, ai, ethical, ai ethics, artificial",135,2024
+2,"fairness, algorithmic, algorithmic fairness, bias, fair",83,2024
+3,"healthcare, patient, clinical, ai, health",93,2024
+4,"financial, credit, banking, fraud, risk",72,2024
+5,"marketing, customer, consumer, personalization, ai",47,2024
+6,"sustainable, sustainability, environmental, energy, ai",35,2024
+7,"xai, explainable, learning, models, interpretability",27,2024
+8,"governance, enterprise, compliance, data, cloud",18,2024
+9,"eu, rights, human rights, international, legal",20,2024
+10,"business, startups, ai, adoption, innovation",14,2024
+11,"chatgpt, language, ai, chatbot, gpt",25,2024
+12,"legal, law, justice, ai, law enforcement",13,2024
+13,"media, journalism, news, ai, content",14,2024
+14,"cybersecurity, security, cyber, threat, threats",18,2024
+15,"hr, hrm, employee, management, human resource",11,2024
+16,"islamic, al, islam, ethics, ethical",9,2024
+17,"african, africa, uganda, ethics, ai",13,2024
+18,"creative, creativity, music, generated, art",11,2024
+19,"india, governance, digital, act, pakistan",8,2024
+20,"research, scientific, journals, publishing, researchers",11,2024
+21,"risk, governance, procurement, organizations, regulatory",7,2024
+22,"business, ethical, csr, corporate, ai",8,2024
+23,"mental, mental health, health, health care, care",7,2024
+24,"military, operations, ai, international, security",7,2024
+25,"ethics, bibliometric, research, publications, information",5,2024
+26,"medical, medical education, education, medicine, ai medicine",8,2024
+27,"federated, federated learning, privacy, learning, data",5,2024
+28,"public, government, public administration, administration, governance",10,2024
+29,"libraries, library, information, academic, services",11,2024
+30,"recruitment, hiring, candidate, talent acquisition, talent",4,2024
+31,"islamic, religious, education, technology, curriculum",5,2024
+32,"legal, deepfake, law, indonesia, dan",6,2024
+33,"supply, supply chain, chain, forecasting, manufacturing",9,2024
+34,"job, workforce, employment, ai, roles",6,2024
+35,"leadership, organizational, commitment, psychological, ethical leadership",5,2024
+36,"christian, human responsibility, theological, communication, responsibility",2,2024
+37,"military, action, domain, global governance, blueprint",1,2024
+38,"gender, women, tech, workers, feminist",3,2024
+39,"fake, fake news, news, detection, media",6,2024
+-1,"ai, data, ethical, systems, governance",761,2025
+0,"education, students, ai, learning, educational",812,2025
+1,"ethics, ai, ethical, ai ethics, human",244,2025
+2,"fairness, bias, algorithmic, algorithmic fairness, models",124,2025
+3,"healthcare, patient, clinical, health, ai",214,2025
+4,"financial, credit, risk, fraud, regulatory",194,2025
+5,"marketing, consumer, customer, personalization, ai",155,2025
+6,"environmental, energy, sustainable, sustainability, ai",89,2025
+7,"xai, explainable, learning, deep, interpretability",45,2025
+8,"governance, data, enterprise, cloud, compliance",46,2025
+9,"rights, eu, legal, international, regulation",35,2025
+10,"business, ai, strategic, adoption, decision",52,2025
+11,"language, chatgpt, ai, chatbots, chatbot",28,2025
+12,"legal, law, justice, judicial, criminal",41,2025
+13,"media, journalism, news, content, ai",43,2025
+14,"cybersecurity, security, threat, cyber, detection",35,2025
+15,"hr, hrm, employee, human resource, management",36,2025
+16,"islamic, al, ethical, principles, ethics",44,2025
+17,"african, africa, governance, indigenous, ethics",18,2025
+18,"copyright, creative, art, works, creativity",27,2025
+19,"india, digital, governance, policy, public",30,2025
+20,"research, academic, scientific, scholarly, publishing",29,2025
+21,"risk, governance, risk management, regulatory, ai governance",32,2025
+22,"ethical, business, corporate, organizations, organizational",30,2025
+23,"mental, mental health, health, digital mental, et al",26,2025
+24,"military, defense, strategic, autonomous, international",17,2025
+25,"bibliometric, research, bibliometric analysis, analysis, trends",27,2025
+26,"medical, medical education, students, education, physicians",28,2025
+27,"federated, privacy, federated learning, learning, privacy preserving",17,2025
+28,"public, government, governance, public sector, public administration",19,2025
+29,"libraries, library, academic, ai, services",17,2025
+30,"recruitment, hiring, candidate, bias, screening",20,2025
+31,"islamic, spiritual, education, religious, study",23,2025
+32,"indonesia, law, legal, regulations, protection",19,2025
+33,"supply, supply chain, chain, chain management, supply chains",13,2025
+34,"job, workforce, ai, reskilling, employment",14,2025
+35,"leadership, organizational, leaders, ai, transformational",16,2025
+36,"theological, religious, christian, theology, moral",16,2025
+37,"ethics education, factors ai, ai, ai ethics, education",5,2025
+38,"gender, feminist, women, injustice, inclusive",9,2025
+39,"fake, fake news, news, detection, media",12,2025

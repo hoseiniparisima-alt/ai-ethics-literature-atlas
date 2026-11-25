@@ -1,0 +1,4 @@
+data/
+outputs/bertopic_model/
+__pycache__/
+.DS_Store

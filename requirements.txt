@@ -1,0 +1,9 @@
+requests
+pandas
+networkx>=3.0
+matplotlib
+scikit-learn
+sentence-transformers
+bertopic
+umap-learn
+hdbscan

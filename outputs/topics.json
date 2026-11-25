@@ -1,0 +1,553 @@
+[
+  {
+    "topic": 0,
+    "label": "AI in education",
+    "keywords": "0_education_students_ai_learning",
+    "size": 1105,
+    "papers_per_year": {
+      "2017": 1,
+      "2020": 4,
+      "2021": 11,
+      "2022": 19,
+      "2023": 42,
+      "2024": 216,
+      "2025": 812
+    }
+  },
+  {
+    "topic": 1,
+    "label": "General AI ethics & responsible AI",
+    "keywords": "1_ethics_ai_ethical_ai ethics",
+    "size": 601,
+    "papers_per_year": {
+      "2015": 1,
+      "2016": 2,
+      "2017": 2,
+      "2018": 3,
+      "2019": 12,
+      "2020": 28,
+      "2021": 43,
+      "2022": 57,
+      "2023": 74,
+      "2024": 135,
+      "2025": 244
+    }
+  },
+  {
+    "topic": 2,
+    "label": "Algorithmic fairness & bias",
+    "keywords": "2_fairness_algorithmic_bias_algorithmic fairness",
+    "size": 411,
+    "papers_per_year": {
+      "2010": 2,
+      "2013": 2,
+      "2014": 1,
+      "2016": 2,
+      "2017": 1,
+      "2018": 10,
+      "2019": 10,
+      "2020": 23,
+      "2021": 36,
+      "2022": 53,
+      "2023": 64,
+      "2024": 83,
+      "2025": 124
+    }
+  },
+  {
+    "topic": 3,
+    "label": "Healthcare & clinical AI",
+    "keywords": "3_healthcare_patient_clinical_health",
+    "size": 393,
+    "papers_per_year": {
+      "2010": 2,
+      "2012": 1,
+      "2019": 4,
+      "2020": 10,
+      "2021": 13,
+      "2022": 13,
+      "2023": 43,
+      "2024": 93,
+      "2025": 214
+    }
+  },
+  {
+    "topic": 4,
+    "label": "Finance, credit & fraud",
+    "keywords": "4_financial_credit_risk_fraud",
+    "size": 322,
+    "papers_per_year": {
+      "2019": 1,
+      "2020": 6,
+      "2021": 8,
+      "2022": 11,
+      "2023": 30,
+      "2024": 72,
+      "2025": 194
+    }
+  },
+  {
+    "topic": 5,
+    "label": "Marketing & consumers",
+    "keywords": "5_marketing_consumer_customer_personalization",
+    "size": 233,
+    "papers_per_year": {
+      "2018": 1,
+      "2019": 2,
+      "2020": 4,
+      "2021": 4,
+      "2022": 5,
+      "2023": 15,
+      "2024": 47,
+      "2025": 155
+    }
+  },
+  {
+    "topic": 6,
+    "label": "Sustainability & energy",
+    "keywords": "6_sustainable_environmental_sustainability_energy",
+    "size": 144,
+    "papers_per_year": {
+      "2021": 3,
+      "2022": 6,
+      "2023": 11,
+      "2024": 35,
+      "2025": 89
+    }
+  },
+  {
+    "topic": 7,
+    "label": "Explainable AI",
+    "keywords": "7_xai_explainable_learning_deep",
+    "size": 89,
+    "papers_per_year": {
+      "2019": 2,
+      "2020": 1,
+      "2021": 1,
+      "2022": 7,
+      "2023": 6,
+      "2024": 27,
+      "2025": 45
+    }
+  },
+  {
+    "topic": 8,
+    "label": "Data governance & compliance",
+    "keywords": "8_governance_data_enterprise_compliance",
+    "size": 77,
+    "papers_per_year": {
+      "2019": 1,
+      "2021": 2,
+      "2022": 5,
+      "2023": 5,
+      "2024": 18,
+      "2025": 46
+    }
+  },
+  {
+    "topic": 9,
+    "label": "Human rights & EU regulation",
+    "keywords": "9_rights_eu_international_human rights",
+    "size": 76,
+    "papers_per_year": {
+      "2019": 2,
+      "2020": 2,
+      "2021": 5,
+      "2022": 8,
+      "2023": 4,
+      "2024": 20,
+      "2025": 35
+    }
+  },
+  {
+    "topic": 10,
+    "label": "Business strategy & adoption",
+    "keywords": "10_business_ai_strategic_adoption",
+    "size": 76,
+    "papers_per_year": {
+      "2019": 1,
+      "2022": 1,
+      "2023": 8,
+      "2024": 14,
+      "2025": 52
+    }
+  },
+  {
+    "topic": 11,
+    "label": "ChatGPT & chatbots",
+    "keywords": "11_chatgpt_language_ai_chatbots",
+    "size": 70,
+    "papers_per_year": {
+      "2021": 3,
+      "2023": 14,
+      "2024": 25,
+      "2025": 28
+    }
+  },
+  {
+    "topic": 12,
+    "label": "Law & criminal justice",
+    "keywords": "12_legal_law_justice_criminal",
+    "size": 68,
+    "papers_per_year": {
+      "2017": 1,
+      "2019": 2,
+      "2020": 1,
+      "2021": 1,
+      "2022": 2,
+      "2023": 7,
+      "2024": 13,
+      "2025": 41
+    }
+  },
+  {
+    "topic": 13,
+    "label": "Media & journalism",
+    "keywords": "13_media_journalism_news_ai",
+    "size": 62,
+    "papers_per_year": {
+      "2020": 2,
+      "2022": 1,
+      "2023": 2,
+      "2024": 14,
+      "2025": 43
+    }
+  },
+  {
+    "topic": 14,
+    "label": "Cybersecurity",
+    "keywords": "14_cybersecurity_threat_security_cyber",
+    "size": 61,
+    "papers_per_year": {
+      "2018": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 3,
+      "2023": 2,
+      "2024": 18,
+      "2025": 35
+    }
+  },
+  {
+    "topic": 15,
+    "label": "HR management",
+    "keywords": "15_hr_hrm_employee_human resource",
+    "size": 58,
+    "papers_per_year": {
+      "2019": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 8,
+      "2024": 11,
+      "2025": 36
+    }
+  },
+  {
+    "topic": 16,
+    "label": "Islamic ethics",
+    "keywords": "16_islamic_al_ethical_ethics",
+    "size": 57,
+    "papers_per_year": {
+      "2022": 1,
+      "2023": 3,
+      "2024": 9,
+      "2025": 44
+    }
+  },
+  {
+    "topic": 17,
+    "label": "AI ethics in Africa",
+    "keywords": "17_african_africa_ethics_governance",
+    "size": 54,
+    "papers_per_year": {
+      "2010": 1,
+      "2011": 4,
+      "2012": 2,
+      "2013": 4,
+      "2014": 1,
+      "2020": 1,
+      "2022": 4,
+      "2023": 6,
+      "2024": 13,
+      "2025": 18
+    }
+  },
+  {
+    "topic": 18,
+    "label": "Copyright & creative work",
+    "keywords": "18_copyright_creative_art_creativity",
+    "size": 47,
+    "papers_per_year": {
+      "2017": 2,
+      "2018": 1,
+      "2022": 3,
+      "2023": 3,
+      "2024": 11,
+      "2025": 27
+    }
+  },
+  {
+    "topic": 19,
+    "label": "India: responsible AI policy",
+    "keywords": "19_india_digital_governance_policy",
+    "size": 45,
+    "papers_per_year": {
+      "2020": 1,
+      "2022": 1,
+      "2023": 5,
+      "2024": 8,
+      "2025": 30
+    }
+  },
+  {
+    "topic": 20,
+    "label": "Research & academic publishing",
+    "keywords": "20_research_authors_scientific_academic",
+    "size": 43,
+    "papers_per_year": {
+      "2022": 1,
+      "2023": 2,
+      "2024": 11,
+      "2025": 29
+    }
+  },
+  {
+    "topic": 21,
+    "label": "Risk management & regulation",
+    "keywords": "21_risk_governance_risk management_regulatory",
+    "size": 43,
+    "papers_per_year": {
+      "2021": 1,
+      "2023": 3,
+      "2024": 7,
+      "2025": 32
+    }
+  },
+  {
+    "topic": 22,
+    "label": "Corporate & managerial ethics",
+    "keywords": "22_ethical_business_corporate_ethics",
+    "size": 43,
+    "papers_per_year": {
+      "2021": 2,
+      "2022": 2,
+      "2023": 1,
+      "2024": 8,
+      "2025": 30
+    }
+  },
+  {
+    "topic": 23,
+    "label": "Mental health",
+    "keywords": "23_mental_mental health_health_care",
+    "size": 42,
+    "papers_per_year": {
+      "2018": 1,
+      "2020": 1,
+      "2021": 3,
+      "2022": 2,
+      "2023": 2,
+      "2024": 7,
+      "2025": 26
+    }
+  },
+  {
+    "topic": 24,
+    "label": "Military & autonomous weapons",
+    "keywords": "24_military_defense_ai_autonomous",
+    "size": 38,
+    "papers_per_year": {
+      "2021": 2,
+      "2022": 3,
+      "2023": 9,
+      "2024": 7,
+      "2025": 17
+    }
+  },
+  {
+    "topic": 25,
+    "label": "Bibliometric studies",
+    "keywords": "25_bibliometric_research_analysis_bibliometric analysis",
+    "size": 38,
+    "papers_per_year": {
+      "2021": 1,
+      "2022": 3,
+      "2023": 2,
+      "2024": 5,
+      "2025": 27
+    }
+  },
+  {
+    "topic": 26,
+    "label": "Medical education",
+    "keywords": "26_medical_medical education_education_students",
+    "size": 37,
+    "papers_per_year": {
+      "2023": 1,
+      "2024": 8,
+      "2025": 28
+    }
+  },
+  {
+    "topic": 27,
+    "label": "Federated learning & privacy",
+    "keywords": "27_federated_federated learning_privacy_learning",
+    "size": 32,
+    "papers_per_year": {
+      "2018": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 3,
+      "2023": 4,
+      "2024": 5,
+      "2025": 17
+    }
+  },
+  {
+    "topic": 28,
+    "label": "Public administration",
+    "keywords": "28_public_government_governance_public administration",
+    "size": 32,
+    "papers_per_year": {
+      "2022": 1,
+      "2023": 2,
+      "2024": 10,
+      "2025": 19
+    }
+  },
+  {
+    "topic": 29,
+    "label": "Libraries",
+    "keywords": "29_libraries_library_academic_information",
+    "size": 30,
+    "papers_per_year": {
+      "2023": 2,
+      "2024": 11,
+      "2025": 17
+    }
+  },
+  {
+    "topic": 30,
+    "label": "Recruitment & hiring",
+    "keywords": "30_recruitment_hiring_candidate_screening",
+    "size": 30,
+    "papers_per_year": {
+      "2019": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 2,
+      "2024": 4,
+      "2025": 20
+    }
+  },
+  {
+    "topic": 31,
+    "label": "Islamic & spiritual education",
+    "keywords": "31_islamic_religious_education_spiritual",
+    "size": 29,
+    "papers_per_year": {
+      "2023": 1,
+      "2024": 5,
+      "2025": 23
+    }
+  },
+  {
+    "topic": 32,
+    "label": "Indonesia: AI law & ethics",
+    "keywords": "32_indonesia_law_legal_deepfake",
+    "size": 26,
+    "papers_per_year": {
+      "2023": 1,
+      "2024": 6,
+      "2025": 19
+    }
+  },
+  {
+    "topic": 33,
+    "label": "Supply chains",
+    "keywords": "33_supply_supply chain_chain_supply chains",
+    "size": 24,
+    "papers_per_year": {
+      "2019": 1,
+      "2022": 1,
+      "2024": 9,
+      "2025": 13
+    }
+  },
+  {
+    "topic": 34,
+    "label": "Jobs & the workforce",
+    "keywords": "34_job_workforce_ai_employment",
+    "size": 24,
+    "papers_per_year": {
+      "2018": 1,
+      "2023": 3,
+      "2024": 6,
+      "2025": 14
+    }
+  },
+  {
+    "topic": 35,
+    "label": "Leadership",
+    "keywords": "35_leadership_organizational_leaders_ai",
+    "size": 22,
+    "papers_per_year": {
+      "2018": 1,
+      "2024": 5,
+      "2025": 16
+    }
+  },
+  {
+    "topic": 36,
+    "label": "Christian & theological ethics",
+    "keywords": "36_theological_christian_religious_moral",
+    "size": 22,
+    "papers_per_year": {
+      "2020": 1,
+      "2022": 2,
+      "2023": 1,
+      "2024": 2,
+      "2025": 16
+    }
+  },
+  {
+    "topic": 37,
+    "label": "AI ethics education & debates",
+    "keywords": "37_ai_ai ethics_ethics_ethics education",
+    "size": 22,
+    "papers_per_year": {
+      "2019": 1,
+      "2020": 4,
+      "2021": 5,
+      "2022": 4,
+      "2023": 2,
+      "2024": 1,
+      "2025": 5
+    }
+  },
+  {
+    "topic": 38,
+    "label": "Gender & women",
+    "keywords": "38_gender_women_feminist_workers",
+    "size": 20,
+    "papers_per_year": {
+      "2021": 3,
+      "2022": 3,
+      "2023": 2,
+      "2024": 3,
+      "2025": 9
+    }
+  },
+  {
+    "topic": 39,
+    "label": "Fake news detection",
+    "keywords": "39_fake_news_fake news_detection",
+    "size": 20,
+    "papers_per_year": {
+      "2023": 2,
+      "2024": 6,
+      "2025": 12
+    }
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "cleaning": {
+    "raw_records": 6486,
+    "after_drop_duplicate_ids": 6486,
+    "after_drop_duplicate_titles": 6369,
+    "after_english_only": 6215,
+    "after_min_50_word_abstracts": 6121,
+    "final_papers": 6121
+  },
+  "network": {
+    "papers": 6121,
+    "citation_links": 4958,
+    "papers_in_largest_component": 2274,
+    "communities": 22,
+    "modularity": 0.578
+  },
+  "years": [
+    2010,
+    2025
+  ],
+  "papers_per_year": {
+    "2010": 5,
+    "2011": 4,
+    "2012": 3,
+    "2013": 6,
+    "2014": 2,
+    "2015": 1,
+    "2016": 4,
+    "2017": 8,
+    "2018": 23,
+    "2019": 51,
+    "2020": 136,
+    "2021": 206,
+    "2022": 295,
+    "2023": 540,
+    "2024": 1375,
+    "2025": 3462
+  },
+  "topics": 40,
+  "unassigned_share": 0.238,
+  "largest_topics": [
+    {
+      "label": "AI in education",
+      "papers": 1105
+    },
+    {
+      "label": "General AI ethics & responsible AI",
+      "papers": 601
+    },
+    {
+      "label": "Algorithmic fairness & bias",
+      "papers": 411
+    },
+    {
+      "label": "Healthcare & clinical AI",
+      "papers": 393
+    },
+    {
+      "label": "Finance, credit & fraud",
+      "papers": 322
+    },
+    {
+      "label": "Marketing & consumers",
+      "papers": 233
+    },
+    {
+      "label": "Sustainability & energy",
+      "papers": 144
+    },
+    {
+      "label": "Explainable AI",
+      "papers": 89
+    }
+  ],
+  "growth_periods": {
+    "early": "2020-2023 (1177 papers)",
+    "late": "2025 (3462 papers)"
+  },
+  "fastest_growing": [
+    {
+      "label": "AI in education",
+      "papers": 1105,
+      "early_share": 0.065,
+      "late_share": 0.235,
+      "change_pp": 16.998
+    },
+    {
+      "label": "Marketing & consumers",
+      "papers": 233,
+      "early_share": 0.024,
+      "late_share": 0.045,
+      "change_pp": 2.098
+    },
+    {
+      "label": "Islamic ethics",
+      "papers": 57,
+      "early_share": 0.003,
+      "late_share": 0.013,
+      "change_pp": 0.931
+    },
+    {
+      "label": "Finance, credit & fraud",
+      "papers": 322,
+      "early_share": 0.047,
+      "late_share": 0.056,
+      "change_pp": 0.931
+    },
+    {
+      "label": "Sustainability & energy",
+      "papers": 144,
+      "early_share": 0.017,
+      "late_share": 0.026,
+      "change_pp": 0.872
+    }
+  ],
+  "fastest_shrinking": [
+    {
+      "label": "Human rights & EU regulation",
+      "papers": 76,
+      "early_share": 0.016,
+      "late_share": 0.01,
+      "change_pp": -0.603
+    },
+    {
+      "label": "ChatGPT & chatbots",
+      "papers": 70,
+      "early_share": 0.014,
+      "late_share": 0.008,
+      "change_pp": -0.636
+    },
+    {
+      "label": "Military & autonomous weapons",
+      "papers": 38,
+      "early_share": 0.012,
+      "late_share": 0.005,
+      "change_pp": -0.698
+    },
+    {
+      "label": "General AI ethics & responsible AI",
+      "papers": 601,
+      "early_share": 0.172,
+      "late_share": 0.07,
+      "change_pp": -10.114
+    },
+    {
+      "label": "Algorithmic fairness & bias",
+      "papers": 411,
+      "early_share": 0.15,
+      "late_share": 0.036,
+      "change_pp": -11.372
+    }
+  ],
+  "community_topic_nmi": 0.253,
+  "largest_communities": [
+    {
+      "community": 0,
+      "papers": 295,
+      "dominant_topic": "Algorithmic fairness & bias",
+      "dominant_share": 0.61
+    },
+    {
+      "community": 1,
+      "papers": 249,
+      "dominant_topic": "General AI ethics & responsible AI",
+      "dominant_share": 0.5
+    },
+    {
+      "community": 2,
+      "papers": 170,
+      "dominant_topic": "General AI ethics & responsible AI",
+      "dominant_share": 0.24
+    },
+    {
+      "community": 3,
+      "papers": 181,
+      "dominant_topic": "AI in education",
+      "dominant_share": 0.83
+    },
+    {
+      "community": 4,
+      "papers": 84,
+      "dominant_topic": "General AI ethics & responsible AI",
+      "dominant_share": 0.29
+    },
+    {
+      "community": 5,
+      "papers": 84,
+      "dominant_topic": "AI in education",
+      "dominant_share": 0.33
+    }
+  ],
+  "most_cited_in_set": [
+    {
+      "title": "The Ethics of AI Ethics: An Evaluation of Guidelines",
+      "year": 2020,
+      "cited_in_set": 250,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "From What to How: An Initial Review of Publicly Available AI Ethics Tools, Methods and Research to Translate Principles into Practices",
+      "year": 2019,
+      "cited_in_set": 119,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "AI Fairness 360: An extensible toolkit for detecting and mitigating algorithmic bias",
+      "year": 2019,
+      "cited_in_set": 105,
+      "topic": "Algorithmic fairness & bias"
+    },
+    {
+      "title": "The uselessness of AI ethics",
+      "year": 2022,
+      "cited_in_set": 74,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "Connecting the dots in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation",
+      "year": 2023,
+      "cited_in_set": 67,
+      "topic": "Unassigned"
+    },
+    {
+      "title": "Artificial Intelligence (AI) Ethics",
+      "year": 2020,
+      "cited_in_set": 58,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "Ethics as a Service: A Pragmatic Operationalisation of AI Ethics",
+      "year": 2021,
+      "cited_in_set": 56,
+      "topic": "Unassigned"
+    },
+    {
+      "title": "AI ethics should not remain toothless! A call to bring back the teeth of ethics",
+      "year": 2020,
+      "cited_in_set": 54,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "Artificial intelligence ethics guidelines for developers and users: clarifying their content and normative implications",
+      "year": 2020,
+      "cited_in_set": 50,
+      "topic": "General AI ethics & responsible AI"
+    },
+    {
+      "title": "Worldwide AI ethics: A review of 200 guidelines and recommendations for AI governance",
+      "year": 2023,
+      "cited_in_set": 49,
+      "topic": "Unassigned"
+    }
+  ]
+}

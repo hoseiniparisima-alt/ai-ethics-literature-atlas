@@ -1,0 +1,8 @@
+{
+  "raw_records": 6486,
+  "after_drop_duplicate_ids": 6486,
+  "after_drop_duplicate_titles": 6369,
+  "after_english_only": 6215,
+  "after_min_50_word_abstracts": 6121,
+  "final_papers": 6121
+}
